@@ -1,0 +1,316 @@
+/* Shake animations for different intensities */
+
+/* Bouncing unicorns animation */
+@keyframes bounce-unicorn-1 {
+  0% { transform: translate(20vw, 10vh) rotate(0deg) scale(1); }
+  12% { transform: translate(75vw, 25vh) rotate(45deg) scale(1.1); }
+  25% { transform: translate(60vw, 70vh) rotate(-30deg) scale(0.9); }
+  37% { transform: translate(15vw, 60vh) rotate(90deg) scale(1.2); }
+  50% { transform: translate(80vw, 15vh) rotate(-60deg) scale(0.8); }
+  62% { transform: translate(30vw, 80vh) rotate(120deg) scale(1.1); }
+  75% { transform: translate(85vw, 50vh) rotate(15deg) scale(0.9); }
+  87% { transform: translate(10vw, 30vh) rotate(-90deg) scale(1.3); }
+  100% { transform: translate(20vw, 10vh) rotate(360deg) scale(1); }
+}
+
+@keyframes bounce-unicorn-2 {
+  0% { transform: translate(70vw, 80vh) rotate(0deg) scale(0.8); }
+  15% { transform: translate(25vw, 20vh) rotate(-45deg) scale(1.2); }
+  30% { transform: translate(85vw, 30vh) rotate(60deg) scale(0.7); }
+  45% { transform: translate(40vw, 75vh) rotate(-120deg) scale(1.1); }
+  60% { transform: translate(10vw, 45vh) rotate(90deg) scale(0.9); }
+  75% { transform: translate(90vw, 65vh) rotate(-30deg) scale(1.3); }
+  90% { transform: translate(50vw, 10vh) rotate(180deg) scale(0.8); }
+  100% { transform: translate(70vw, 80vh) rotate(-360deg) scale(0.8); }
+}
+
+@keyframes bounce-unicorn-3 {
+  0% { transform: translate(50vw, 50vh) rotate(0deg) scale(1); }
+  10% { transform: translate(80vw, 80vh) rotate(72deg) scale(1.1); }
+  20% { transform: translate(20vw, 70vh) rotate(-36deg) scale(0.9); }
+  30% { transform: translate(90vw, 20vh) rotate(144deg) scale(1.2); }
+  40% { transform: translate(15vw, 15vh) rotate(-108deg) scale(0.8); }
+  50% { transform: translate(75vw, 60vh) rotate(216deg) scale(1.1); }
+  60% { transform: translate(35vw, 85vh) rotate(-72deg) scale(0.9); }
+  70% { transform: translate(85vw, 35vh) rotate(288deg) scale(1.3); }
+  80% { transform: translate(25vw, 40vh) rotate(-144deg) scale(0.7); }
+  90% { transform: translate(65vw, 15vh) rotate(324deg) scale(1.1); }
+  100% { transform: translate(50vw, 50vh) rotate(360deg) scale(1); }
+}
+
+@keyframes bounce-unicorn-4 {
+  0% { transform: translate(30vw, 70vh) rotate(0deg) scale(0.9); }
+  20% { transform: translate(80vw, 40vh) rotate(-90deg) scale(1.2); }
+  40% { transform: translate(20vw, 20vh) rotate(180deg) scale(0.8); }
+  60% { transform: translate(90vw, 75vh) rotate(90deg) scale(1.1); }
+  80% { transform: translate(40vw, 10vh) rotate(-180deg) scale(0.9); }
+  100% { transform: translate(30vw, 70vh) rotate(-360deg) scale(0.9); }
+}
+
+@keyframes bounce-unicorn-5 {
+  0% { transform: translate(60vw, 30vh) rotate(0deg) scale(1.1); }
+  25% { transform: translate(15vw, 75vh) rotate(135deg) scale(0.8); }
+  50% { transform: translate(85vw, 85vh) rotate(-90deg) scale(1.2); }
+  75% { transform: translate(25vw, 25vh) rotate(225deg) scale(0.9); }
+  100% { transform: translate(60vw, 30vh) rotate(360deg) scale(1.1); }
+}
+
+.floating-unicorn {
+  position: fixed;
+  font-size: 2rem;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.6;
+}
+
+.floating-unicorn-1 {
+  animation: bounce-unicorn-1 18s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.floating-unicorn-2 {
+  animation: bounce-unicorn-2 22s ease-in-out infinite;
+  animation-delay: 0.3s;
+}
+
+.floating-unicorn-3 {
+  animation: bounce-unicorn-3 15s ease-in-out infinite;
+  animation-delay: 0.1s;
+}
+
+.floating-unicorn-4 {
+  animation: bounce-unicorn-4 20s ease-in-out infinite;
+  animation-delay: 0.5s;
+}
+
+.floating-unicorn-5 {
+  animation: bounce-unicorn-5 25s ease-in-out infinite;
+  animation-delay: 0.2s;
+}
+
+@keyframes shake-mild {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  10% { transform: translateX(-1px) translateY(0px) rotate(-0.2deg); }
+  20% { transform: translateX(1px) translateY(0px) rotate(0.2deg); }
+  30% { transform: translateX(-1px) translateY(0px) rotate(-0.15deg); }
+  40% { transform: translateX(1px) translateY(0px) rotate(0.15deg); }
+  50% { transform: translateX(-1px) translateY(0px) rotate(-0.1deg); }
+  60% { transform: translateX(1px) translateY(0px) rotate(0.1deg); }
+  70% { transform: translateX(-1px) translateY(0px) rotate(-0.2deg); }
+  80% { transform: translateX(1px) translateY(0px) rotate(0.2deg); }
+  90% { transform: translateX(-0.5px) translateY(0px) rotate(-0.1deg); }
+}
+
+@keyframes shake-medium {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  10% { transform: translateX(-3px) translateY(-1px) rotate(-1deg); }
+  20% { transform: translateX(3px) translateY(1px) rotate(1deg); }
+  30% { transform: translateX(-2px) translateY(-1px) rotate(-0.8deg); }
+  40% { transform: translateX(2px) translateY(1px) rotate(0.8deg); }
+  50% { transform: translateX(-3px) translateY(-1px) rotate(-1deg); }
+  60% { transform: translateX(3px) translateY(1px) rotate(1deg); }
+  70% { transform: translateX(-2px) translateY(-1px) rotate(-0.8deg); }
+  80% { transform: translateX(2px) translateY(1px) rotate(0.8deg); }
+  90% { transform: translateX(-1px) translateY(0px) rotate(-0.5deg); }
+}
+
+@keyframes shake-strong {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  10% { transform: translateX(-8px) translateY(-3px) rotate(-2.6deg); }
+  20% { transform: translateX(8px) translateY(3px) rotate(2.6deg); }
+  30% { transform: translateX(-7px) translateY(-2px) rotate(-2.3deg); }
+  40% { transform: translateX(7px) translateY(2px) rotate(2.3deg); }
+  50% { transform: translateX(-6px) translateY(-2px) rotate(-2deg); }
+  60% { transform: translateX(6px) translateY(2px) rotate(2deg); }
+  70% { transform: translateX(-8px) translateY(-3px) rotate(-2.6deg); }
+  80% { transform: translateX(8px) translateY(3px) rotate(2.6deg); }
+  90% { transform: translateX(-5px) translateY(-1px) rotate(-1.3deg); }
+}
+
+@keyframes shake-violent {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  5% { transform: translateX(-11px) translateY(-4px) rotate(-4deg); }
+  10% { transform: translateX(11px) translateY(4px) rotate(4deg); }
+  15% { transform: translateX(-10px) translateY(-3px) rotate(-3.3deg); }
+  20% { transform: translateX(10px) translateY(3px) rotate(3.3deg); }
+  25% { transform: translateX(-10px) translateY(-4px) rotate(-3.6deg); }
+  30% { transform: translateX(10px) translateY(4px) rotate(3.6deg); }
+  35% { transform: translateX(-11px) translateY(-3px) rotate(-4deg); }
+  40% { transform: translateX(11px) translateY(3px) rotate(4deg); }
+  45% { transform: translateX(-9px) translateY(-4px) rotate(-3deg); }
+  50% { transform: translateX(9px) translateY(4px) rotate(3deg); }
+  55% { transform: translateX(-11px) translateY(-5px) rotate(-3.6deg); }
+  60% { transform: translateX(11px) translateY(5px) rotate(3.6deg); }
+  65% { transform: translateX(-10px) translateY(-2px) rotate(-3.3deg); }
+  70% { transform: translateX(10px) translateY(2px) rotate(3.3deg); }
+  75% { transform: translateX(-8px) translateY(-3px) rotate(-2.6deg); }
+  80% { transform: translateX(8px) translateY(3px) rotate(2.6deg); }
+  85% { transform: translateX(-8px) translateY(-3px) rotate(-2.3deg); }
+  90% { transform: translateX(8px) translateY(3px) rotate(2.3deg); }
+  95% { transform: translateX(-6px) translateY(-2px) rotate(-1.6deg); }
+}
+
+/* Apply animations to shake classes */
+.shake-mild {
+  animation: shake-mild 0.3s ease-in-out infinite;
+}
+
+.shake-medium {
+  animation: shake-medium 0.6s ease-in-out infinite;
+}
+
+.shake-strong {
+  animation: shake-strong 0.2s ease-in-out infinite;
+}
+
+.shake-violent {
+  animation: shake-violent 0.15s ease-in-out infinite;
+}
+
+/* Collapse animation for scores below 25 */
+@keyframes collapse {
+  0% {
+    transform: scale(1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) translateY(0px);
+    opacity: 1;
+    filter: blur(0px) brightness(1);
+  }
+  15% {
+    transform: scale(0.98) rotateX(-2deg) rotateY(1deg) rotateZ(-0.5deg) translateY(-5px);
+    opacity: 0.95;
+    filter: blur(0.5px) brightness(0.9);
+  }
+  30% {
+    transform: scale(0.9) rotateX(-8deg) rotateY(3deg) rotateZ(-2deg) translateY(-10px);
+    opacity: 0.85;
+    filter: blur(1px) brightness(0.7);
+  }
+  45% {
+    transform: scale(0.75) rotateX(-20deg) rotateY(5deg) rotateZ(-5deg) translateY(0px);
+    opacity: 0.7;
+    filter: blur(2px) brightness(0.5);
+  }
+  60% {
+    transform: scale(0.55) rotateX(-40deg) rotateY(8deg) rotateZ(-10deg) translateY(20px);
+    opacity: 0.5;
+    filter: blur(3px) brightness(0.3);
+  }
+  75% {
+    transform: scale(0.3) rotateX(-65deg) rotateY(12deg) rotateZ(-15deg) translateY(40px);
+    opacity: 0.3;
+    filter: blur(5px) brightness(0.2);
+  }
+  90% {
+    transform: scale(0.1) rotateX(-85deg) rotateY(15deg) rotateZ(-20deg) translateY(60px);
+    opacity: 0.15;
+    filter: blur(8px) brightness(0.1);
+  }
+  100% {
+    transform: scale(0.05) rotateX(-95deg) rotateY(20deg) rotateZ(-25deg) translateY(80px);
+    opacity: 0.05;
+    filter: blur(10px) brightness(0.05);
+  }
+}
+
+@keyframes collapse-rebuild {
+  0% {
+    transform: scale(0.05) rotateX(-95deg) rotateY(20deg) rotateZ(-25deg) translateY(80px);
+    opacity: 0.05;
+    filter: blur(10px) brightness(0.05);
+  }
+  20% {
+    transform: scale(0.2) rotateX(-60deg) rotateY(15deg) rotateZ(-15deg) translateY(40px);
+    opacity: 0.3;
+    filter: blur(5px) brightness(0.3);
+  }
+  40% {
+    transform: scale(0.5) rotateX(-30deg) rotateY(8deg) rotateZ(-8deg) translateY(10px);
+    opacity: 0.6;
+    filter: blur(2px) brightness(0.6);
+  }
+  60% {
+    transform: scale(0.8) rotateX(-10deg) rotateY(3deg) rotateZ(-2deg) translateY(-5px);
+    opacity: 0.8;
+    filter: blur(1px) brightness(0.8);
+  }
+  80% {
+    transform: scale(1.05) rotateX(2deg) rotateY(-1deg) rotateZ(1deg) translateY(-3px);
+    opacity: 0.95;
+    filter: blur(0.5px) brightness(1.1);
+  }
+  100% {
+    transform: scale(1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) translateY(0px);
+    opacity: 1;
+    filter: blur(0px) brightness(1);
+  }
+}
+
+.collapse {
+  animation: collapse 3s ease-in-out forwards;
+}
+
+.collapse-rebuild {
+  animation: collapse-rebuild 2s ease-out forwards;
+}
+
+/* Progressive dissolve levels */
+.dissolve-1 {
+  opacity: 0.95;
+}
+
+.dissolve-2 {
+  opacity: 0.9;
+}
+
+.dissolve-3 {
+  opacity: 0.8;
+}
+
+.dissolve-4 {
+  opacity: 0.65;
+}
+
+.dissolve-5 {
+  opacity: 0.4;
+}
+
+.dissolve-6 {
+  opacity: 0.15;
+}
+.deterioration-1 {
+  filter: brightness(0.93) contrast(1.07) hue-rotate(2deg);
+  transform: rotate(0.7deg) scale(0.999);
+}
+
+.deterioration-2 {
+  filter: brightness(0.9) contrast(1.1) hue-rotate(5deg);
+  transform: rotate(1.3deg) scale(0.997);
+  border: 1px solid rgba(255, 200, 0, 0.27);
+}
+
+.deterioration-3 {
+  filter: brightness(0.87) contrast(1.13) hue-rotate(10deg) saturate(1.07);
+  transform: rotate(2deg) scale(0.993);
+  border: 2px solid rgba(255, 165, 0, 0.4);
+  box-shadow: 0 0 5px rgba(255, 150, 0, 0.2);
+}
+
+.deterioration-4 {
+  filter: brightness(0.83) contrast(1.17) hue-rotate(15deg) saturate(1.2);
+  transform: rotate(2.7deg) scale(0.99);
+  border: 2px solid rgba(255, 120, 0, 0.53);
+  box-shadow: 0 0 10px rgba(255, 80, 0, 0.33);
+}
+
+.deterioration-5 {
+  filter: brightness(0.8) contrast(1.2) hue-rotate(20deg) saturate(1.33) blur(0.2px);
+  transform: rotate(3.3deg) scale(0.987);
+  border: 2px solid rgba(255, 69, 0, 0.6);
+  box-shadow: 0 0 13px rgba(255, 30, 0, 0.47);
+}
+
+.deterioration-6 {
+  filter: brightness(0.77) contrast(1.27) hue-rotate(27deg) saturate(1.47) blur(0.53px);
+  transform: rotate(4deg) scale(0.983);
+  border: 3px solid rgba(255, 0, 0, 0.67);
+  box-shadow: 0 0 17px rgba(255, 0, 0, 0.53), inset 0 0 7px rgba(255, 0, 0, 0.2);
+}
